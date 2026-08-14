@@ -19,7 +19,7 @@ News
 Papers
 ======  
 26. (Technical Report) Pailitao-MMSearch: Building Native E-Commerce Multimodal Search Foundation.  
-   Xiaohan Ye, Xu Chen, Zihan Gong, Jian Ding, Lianyu Du, Baicheng Chen, Yunmeng Shu, Jingqian Zhao, Zhixiang Zhao, Shuaiqi Jia, Chong Ma, Shuwen Xiao, Xiangheng Kong, Yuan Gao, Jun Song, Jinsong Lan, Xiaoyong Zhu, Bo Zheng    
+   Xiaohan Ye, Xu Chen†, Zihan Gong, Jian Ding, Lianyu Du, Baicheng Chen, Yunmeng Shu, Jingqian Zhao, Zhixiang Zhao, Shuaiqi Jia, Chong Ma, Shuwen Xiao, Xiangheng Kong, Yuan Gao, Jun Song, Jinsong Lan, Xiaoyong Zhu, Bo Zheng    
    [https://arxiv.org/abs/2607.17499](https://arxiv.org/abs/2607.17499) (July, 2026)  
 25. Multi-Branch Cooperation Networks for Enhanced Click-Through Rate Prediction in Large-Scale E-Commerce Search.  
    Xu Chen, Zida Cheng, Shuai Xiao, Chen Ju, Xiaoming Liu, Jinsong Lan, Xiaoyong Zhu, Bo Zheng  
