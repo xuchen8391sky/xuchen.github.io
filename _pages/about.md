@@ -18,7 +18,7 @@ Research Interests
 Job Experience
 ======   
 **·** **Team Leader** (May, 2025 -- Now)  
-Manage a 12+ people group of Pailitao's *Multi-Modal Ranking, Relevance and Device Intelligence*    
+Manage a 17+ people group of Pailitao's *Multi-Modal Ranking, Relevance and Device Intelligence*    
 **·** **Algorithm Expert** (May, 2024 -- May, 2025)  
 Taobao Pailitao, Alibaba Group  
 **·** **Senior Algorithm Engineer** (October, 2021 -- April, 2024)  
