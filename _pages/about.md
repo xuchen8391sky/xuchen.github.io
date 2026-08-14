@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am currently working at Alibaba Group, focusing on developing large-scale multi-modal searching system (i.e. Pailitao or 拍立淘) at Taobao. Pailitao has become one of the largest ranking/visual/multi-modal application scenarios in China, serving hundred of million customers. My research mainly focuses on representation learning, information retrieval and multi-modal large language models. Before taking the faculty job, I received the PhD degree from Shanghai Jiao Tong University (SJTU) in 2021.09. I also received the dual PhD degree from University of Technology, Sydney (UTS) in 2022.05. I have published 15+ top journal and conference papers, with 2300+ google scholar citations. I have also been the PC members of top conferences including ICML, NeurIPS, ICLR, KDD and serves as the reviewer of top journals such as TPAMI, TNNLS, MLJ, TKDE.
+I am currently working at Alibaba Group, focusing on developing large-scale multi-modal searching system (i.e. Pailitao or 拍立淘) at Taobao. Pailitao has become one of the largest ranking/visual/multi-modal application scenarios in China, serving hundred of million customers. My research mainly focuses on representation learning, information retrieval and multi-modal large language models. Before taking the faculty job, I received the PhD degree from Shanghai Jiao Tong University (SJTU) in 2021.09. I also received the dual PhD degree from University of Technology, Sydney (UTS) in 2022.05. I have published 15+ top journal and conference papers, with 2400+ google scholar citations. I have also been the PC members of top conferences including ICML, NeurIPS, ICLR, KDD and serves as the reviewer of top journals such as TPAMI, TNNLS, MLJ, TKDE.
 
 Research Interests
 ======    
@@ -39,6 +39,7 @@ Electronic Information Engineering, XiDian University
 
 Honors and Awards
 ======   
+**·** 2026 WWW 2026 TrustFM Rising Star Award  
 **·** 2024 淘天集团--技术坚毅之星(持续为拍立淘业务做出出色的贡献)  
 **·** 2021 杭州市顶尖人才(淘天校招SSP或阿里星offer可评选)  
 **·** 2019 中国留学基金委CSC公派留学奖学金  
