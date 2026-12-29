@@ -1,13 +1,14 @@
 ---
-layout: archive
-title: "CV"
+layout: profile
+title: CV
 permalink: /cv/
-author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
-
-To be done
-======
+<div class="heading">
+  <strong>{{ site.author.name }} · Alibaba Group · {{ site.author.location }}</strong>
+  <a href="{{ '/publications/' | relative_url }}">Publications →</a>
+</div>
+<div class="contacts">{% include contacts.html %}</div>
+{% include experience.html %}

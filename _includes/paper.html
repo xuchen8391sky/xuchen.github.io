@@ -1,0 +1,10 @@
+<article class="paper">
+  <div class="venue">{{ include.paper.venue | escape }}</div>
+  <div>
+    <h3>
+      {% if include.paper.url %}<a href="{{ include.paper.url }}">{% endif %}
+      {{ include.paper.title | escape }}{% if include.paper.url %} <span class="arrow" aria-hidden="true">↗</span></a>{% endif %}
+    </h3>
+    <p>{{ include.paper.authors | escape | replace: 'Xu Chen', '<strong>Xu Chen</strong>' | replace: '*', '<sup title="Equal contribution">*</sup>' | replace: '†', '<sup title="Corresponding author">†</sup>' }}</p>
+  </div>
+</article>

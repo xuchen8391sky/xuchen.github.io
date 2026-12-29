@@ -1,0 +1,163 @@
+# Newest year first. Append * for equal contribution and † for correspondence.
+- year: 2027
+  venue: "ICLR 2027"
+  title: "Reasoning Quality Matters: Combating Reasoning Collapse in LLM-based Embedding Learning"
+  authors: "Zihan Gong*, Xiaohan Ye*, Jiangchao Yao, Jinsong Lan, Xiaoyong Zhu, Xu Chen*†"
+  url: "https://arxiv.org/abs/2609.20563"
+
+- year: 2027
+  venue: "ICLR 2027"
+  title: "Structural Process Supervision for Latent Chain-of-Thought Reasoning"
+  authors: "Yiqi Li, Xu Chen†, Chen Ju, Jiangchao Yao, Zhaoyang Li, Jinsong Lan, Xiaoyong Zhu, Yu Wang"
+  url: "https://arxiv.org/abs/2609.09928"
+
+- year: 2027
+  venue: "ICLR 2027"
+  title: "Ripple-Pivot Search: Active Parallel Decoding for Diffusion Large Language Models"
+  authors: "Yushi Ye, Xu Chen, Haoyun Jiang, Jinsong Lan, Haihong Tang, Xiangtao Li, Mingming Gong, Ivor Tsang, Yanfeng Wang, Jiangchao Yao"
+  url: "https://arxiv.org/abs/2608.11742"
+
+- year: 2026
+  venue: "Technical Report · October 2026"
+  title: "PailitaoMMSearch2.0 Technical Report: Scaling Generative Retrieval to Unified End-to-End Multimodal Search"
+  authors: "Xiaohan Ye, Zihan Gong, Jingqian Zhao, Lianyu Du, Yunmeng Shu, Xu Chen†, Zesheng Zhou, Renchun You, Bocheng Chen, Jinsong Lan, Haihong Tang, Bo Zheng"
+  url: "https://arxiv.org/abs/2610.36958"
+
+- year: 2026
+  venue: "Technical Report · July 2026"
+  title: "Pailitao-MMSearch: Building Native E-Commerce Multimodal Search Foundation"
+  authors: "Xiaohan Ye, Xu Chen†, Zihan Gong, Jian Ding, Lianyu Du, Baicheng Chen, Yunmeng Shu, Jingqian Zhao, Zhixiang Zhao, Shuaiqi Jia, Chong Ma, Shuwen Xiao, Xiangheng Kong, Yuan Gao, Jun Song, Jinsong Lan, Xiaoyong Zhu, Bo Zheng"
+  url: "https://arxiv.org/abs/2607.17499"
+
+- year: 2026
+  venue: "WWW 2026 TrustFM"
+  title: "Multi-Branch Cooperation Networks for Enhanced Click-Through Rate Prediction in Large-Scale E-Commerce Search"
+  authors: "Xu Chen, Zida Cheng, Shuai Xiao, Chen Ju, Xiaoming Liu, Jinsong Lan, Xiaoyong Zhu, Bo Zheng"
+  url: "https://dl.acm.org/doi/10.1145/3774905.3795839"
+
+- year: 2026
+  venue: "CVPR 2026"
+  title: "Rejection Mixing: Fast Semantic Propagation of Mask Tokens for Efficient DLLM Inference"
+  authors: "Yushi Ye, Feng Hong, Huangjie Zheng, Xu Chen, Zhiyong Chen, Yanfeng Wang, Jiangchao Yao"
+  url: "https://arxiv.org/abs/2602.22868"
+
+- year: 2026
+  venue: "Technical Report · arXiv Feb. 2026"
+  title: "Pailitao-VL: Unified Embedding and Reranker for Real-Time Multi-Modal Industrial Search"
+  authors: "Lei Chen, Chen Ju, Xu Chen, Zhicheng Wang, Yuheng Jiao, Hongfeng Zhan, Zhaoyang Li, Shihao Xu, Zhixiang Zhao, Tong Jia, Lin Li, Yuan Gao, Jun Song, Jinsong Lan, Xiaoyong Zhu, Bo Zheng"
+  url: "https://arxiv.org/abs/2602.13704"
+
+- year: 2026
+  venue: "WWW 2026 CasualTFM"
+  title: "Multi-Branch Cooperation Networks for Enhanced Click-Through Rate Prediction in Large-Scale E-Commerce Search"
+  authors: "Xu Chen, Zida Cheng, Shuai Xiao, Chen Ju, Xiaoming Liu, Jinsong Lan, Xiaoyong Zhu, Bo Zheng"
+
+- year: 2026
+  venue: "ACM TOIS 2026"
+  title: "Counterfactual Learning-Driven Representation Disentanglement for Search-Enhanced Recommendation"
+  authors: "Jiajun Cui, Xu Chen, Shuai Xiao, Chen Ju, Jinsong Lan, Qingwen Liu, Wei Zhang"
+  url: "https://arxiv.org/abs/2411.18631"
+
+- year: 2025
+  venue: "arXiv Nov. 2025"
+  title: "Enhancing Sequential Recommendation with World Knowledge from Large Language Models"
+  authors: "Tianjie Dai, Xu Chen†, Yunmeng Shu, Jinsong Lan, Xiaoyong Zhu, Jiangchao Yao, Bo Zheng"
+  url: "https://arxiv.org/abs/2511.20177"
+
+- year: 2025
+  venue: "arXiv Nov. 2025"
+  title: "Explore More, Learn Better: Parallel MLLM Embeddings under Mutual Information Minimization"
+  authors: "Zhicheng Wang, Chen Ju, Xu Chen, Shuai Xiao, Jinsong Lan, Xiaoyong Zhu, Ying Chen, Zhiguo Cao"
+  url: "https://arxiv.org/pdf/2511.01588"
+
+- year: 2025
+  venue: "arXiv Nov. 2025"
+  title: "Wave-Particle (Continuous-Discrete) Dualistic Visual Tokenization for Unified Understanding and Generation"
+  authors: "Yizhu Chen, Chen Ju, Zhicheng Wang, Shuai Xiao, Xu Chen, Jinsong Lan, Xiaoyong Zhu, Ying Chen"
+  url: "https://arxiv.org/abs/2511.01593"
+
+- year: 2025
+  venue: "arXiv Sep. 2025"
+  title: "Leveraging Scene Context with Dual Networks for Sequential User Behavior Modeling"
+  authors: "Xu Chen*, Yunmeng Shu*, Yuangang Pan, Jinsong Lan, Xiaoyong Zhu, Shuai Xiao, Haojin Zhu, Ivow W. Tsang, Bo Zheng"
+  url: "https://arxiv.org/abs/2509.26172"
+
+- year: 2024
+  venue: "European Conference on Computer Vision (ECCV 2024)"
+  title: "Turbo: Informativity-Driven Acceleration Plug-in for Vision-Language Models"
+  authors: "Chen Ju, Haicheng Wang, Zeqian Li, Xu Chen, Zhonghua Zhai, Weilin Huang, Shuai Xiao"
+
+- year: 2024
+  venue: "ACM The Web Conference (WWW 2024)"
+  title: "Enhancing Cross-Domain Click-Through Rate Prediction via Explicit Feature Augmentation"
+  authors: "Xu Chen, Zida Cheng, Jiangchao Yao, Chen Ju, Weilin Huang, Jinsong Lan, Xiaoyi Zeng, Shuai Xiao"
+
+- year: 2023
+  venue: "IEEE Transactions on Neural Networks and Learning Systems (TNNLS 2023)"
+  title: "Coarse-to-fine Contrastive Learning on Graphs"
+  authors: "Peiyao Zhao, Yuangang Pan, Xin Li, Xu Chen, Ivor W Tsang, Lejian Liao"
+
+- year: 2023
+  venue: "ACM Transactions on Information Systems (ACM TOIS 2023)"
+  title: "Towards Equivalent Transformation of User Preferences in Cross Domain Recommendation"
+  authors: "Xu Chen, Ya Zhang, Ivor Tsang, Yuangang Pan, Jingchao Su"
+
+- year: 2023
+  venue: "Transactions on Machine Learning Research (TMLR 2023)"
+  title: "Contrastive Attraction and Contrastive Repulsion for Representation Learning"
+  authors: "Huangjie Zheng*, Xu Chen*, Jiangchao Yao, Hongxia Yang, Chunyuan Li, Ya Zhang, Hao Zhang, Ivor Tsang, Jingren Zhou, Mingyuan Zhou"
+
+- year: 2023
+  venue: "arXiv 2023"
+  title: "Active Sampling for Node Attribute Completion on Graphs"
+  authors: "Benyuan Liu, Xu Chen, Yanfeng Wang, Ya Zhang, Zhi Cao, Ivor Tsang"
+
+- year: 2022
+  venue: "International Conference on Machine Learning workshop (ICML workshop 2022)"
+  title: "Neural Message Passing for Visual Relationship Detection"
+  authors: "Yue Hu, Siheng Chen, Xu Chen, Ya Zhang, Xiao Gu"
+
+- year: 2021
+  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI 2021)"
+  title: "Symbiotic Graph Neural Networks for 3d Skeleton-based Human Action Recognition and Motion Prediction"
+  authors: "Maosen Li, Siheng Chen, Xu Chen, Ya Zhang, Yanfeng Wang, Qi Tian"
+
+- year: 2020
+  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI 2020)"
+  title: "Learning on Attribute-Missing Graphs"
+  authors: "Xu Chen, Siheng Chen, Jiangchao Yao, Huangjie Zheng, Ya Zhang, Ivor W Tsang"
+
+- year: 2020
+  venue: "Pattern Recognition (PR 2020)"
+  title: "Learning Node Representations against Perturbations"
+  authors: "Xu Chen, Yuangang Pan, Ivor Tsang, Ya Zhang"
+
+- year: 2020
+  venue: "IEEE International Conference on Knowledge Graphs (ICKG 2020)"
+  title: "Dual Graph Embedding for Object-Tag Link Prediction on the Knowledge Graph"
+  authors: "Chenyang Li, Xu Chen, Ya Zhang, Siheng Chen, Dan Lv, Yanfeng Wang"
+
+- year: 2020
+  venue: "IEEE International Conference on Knowledge Graphs (ICKG 2020)"
+  title: "Collaborative Adversarial Learning for Relational Learning on Multiple Bipartite Graphs"
+  authors: "Jingchao Su, Xu Chen, Ya Zhang, Siheng Chen, Dan Lv, Chenyang Li"
+
+- year: 2019
+  venue: "ACM Transactions on the Web (TWEB 2019)"
+  title: "Decoupled Variational Embedding for Signed Directed Networks"
+  authors: "Xu Chen, Jiangchao Yao, Maosen Li, Ya Zhang, Yanfeng Wang"
+
+- year: 2019
+  venue: "International Conference on Computer Vision and Pattern Recognition (CVPR 2019)"
+  title: "Actional-Structural Graph Convolutional Networks for Skeleton-based Action Recognition"
+  authors: "Maosen Li, Siheng Chen, Xu Chen, Ya Zhang, Yanfeng Wang, Qi Tian"
+
+- year: 2018
+  venue: "IEEE International Conference on Data Mining Workshops (ICDM workshop 2018)"
+  title: "Recommendation with Hybrid Interest Model"
+  authors: "Hanqing Zhao, Xu Chen, Jiangchao Yao, Ya Zhang, Yanfeng Wang"
+
+- year: 2018
+  venue: "The AAAI-2019 workshop on recommender systems and natural language processing (AAAI workshop 2018)"
+  title: "Variational Collaborative Learning for User Probabilistic Representation"
+  authors: "Kenan Cui, Xu Chen, Jiangchao Yao, Ya Zhang"

@@ -1,0 +1,4 @@
+{% assign addresses = site.author.email | split: ';' %}
+{% for email in addresses %}
+<a href="mailto:{{ email }}"><span class="icon" aria-hidden="true">&#xf0e0;</span>{{ email }}</a>
+{% endfor %}
