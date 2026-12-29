@@ -18,7 +18,7 @@ redirect_from:
       <img src="{{ '/images/' | append: site.author.avatar | relative_url }}" alt="Xu Chen by the lakeside" width="768" height="1024">
     </div>
     <div class="summary">
-      <p>I lead a team working on <strong>Pailitao (拍立淘)</strong>, Taobao’s multimodal search system. We build ranking, relevance and on-device intelligence models for one of China’s largest visual search platforms, serving hundreds of millions of customers.</p>
+      <p>I am working on <strong>Pailitao (拍立淘)</strong>, Taobao’s multimodal search system. We build ranking, relevance and on-device intelligence models for one of China’s largest visual search platforms, serving hundreds of millions of customers.</p>
       <div class="links">
         <a href="{{ site.author.googlescholar }}"><span class="icon" aria-hidden="true">&#xf19d;</span>Google Scholar</a>
         <a href="https://github.com/{{ site.author.github }}"><span class="social" aria-hidden="true">&#xf09b;</span>GitHub</a>
@@ -63,7 +63,7 @@ redirect_from:
   </section>
   <section>
     <h2>Short Biography</h2>
-    <p>I earned my PhD from Shanghai Jiao Tong University (SJTU) in September 2021 and completed my dual PhD at the University of Technology Sydney (UTS) in May 2022. I have published more than 15 papers in leading journals and conferences, with over 2,400 citations on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
+    <p>I earned my PhD from Shanghai Jiao Tong University (SJTU) in September 2021 and completed my dual PhD at the University of Technology Sydney (UTS) in May 2022. I have published more than 15 papers in leading journals and conferences, with over 2,500 citations on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
     <p>I have served on the program committees of ICML, NeurIPS, ICLR and KDD, and as a <a href="{{ '/service/' | relative_url }}">reviewer</a> for TPAMI, TNNLS, MLJ and TKDE.</p>
   </section>
   {% include experience.html %}
